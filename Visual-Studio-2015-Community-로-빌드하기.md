@@ -1,4 +1,4 @@
-1. Git 클라이언트를 설치하여 HPuTTY 코드를 Clone
+1. Git 클라이언트를 설치하여 HPuTTY 프로젝트를 Clone 합니다.
 2. [Visual Studio 2015 Community](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)를 설치합니다.
   1. "C++" 관련 기능을 체크하여 설치합니다
 3. Perl 인터프리터가 필요한대 [Strawberry Perl](http://strawberryperl.com/) 를 추천합니다.
